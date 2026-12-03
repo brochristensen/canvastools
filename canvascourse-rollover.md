@@ -61,6 +61,15 @@ In course **108032**, go to **Settings → Sections → Section 5 → Cross-List
 - Check that modules, the syllabus, and key assignments are present. Spot-check early-, middle-, and late-term due dates. Flag due dates on no-class days, stale dates written in page text, missing links, and external tools that need reconnection. Report issues without silently changing them.
 - Report the destination URL, verified date range, sections moved (if any), Canvas's exact import status, and any warnings with links. Do not say everything copied successfully if Canvas reports an issue. Do not include student names, grades, or submissions in the report.
 
+## 5. Audit the course dates
+
+Audit the schedule before calling the rollover complete. Canvas can carry source-date conflicts into the new semester even when the import succeeds.
+
+1. In the destination, check **Modules** and the **Syllabus** course summary. Make a table with one row per numbered module: module name, intended teaching week, actual due and to-do dates, and any conflict or proposed date. Include attendance, assignments, quizzes, and dated preparation pages.
+2. Compare the dates with the institution's current official calendar for the correct term or block. Check holidays, substitute class days, and final exam dates. Flag consecutive modules that share a teaching week, unexpected gaps, attendance on no-class days, deadlines outside the term, and items due outside their intended module week.
+3. Show the professor the table, any conflicts, and specific proposed dates before changing the schedule. Some overlaps are intentional. If a change would move later modules, show the affected dates too. Apply only the approved changes in the destination; leave the source unchanged.
+4. Reopen the destination after saving and verify the dates in Canvas. Leave the course unpublished. If you cannot access Canvas, guide the professor through the same checks and say which dates you could not verify.
+
 ### Canvas references
 
 - [Cross-list a section in Canvas](https://community.instructure.com/en/kb/articles/660764-how-do-i-cross-list-a-section-in-a-course-as-an-instructor)
