@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A reusable sample template for creating clear, step-by-step instructional pages.">
+  <title>Instruction Guide Template</title>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-MV9W1GLVVM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202938;
+      --muted: #526174;
+      --line: #d8e0e8;
+      --paper: #ffffff;
+      --wash: #f3f6fa;
+      --blue: #174f83;
+      --blue-dark: #103a61;
+      --blue-pale: #eaf3fb;
+      --notice: #fff8e7;
+      --notice-border: #d59b22;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--wash); color: var(--ink); line-height: 1.68; }
+    a { color: var(--blue); text-decoration-thickness: .08em; text-underline-offset: .16em; }
+    a:hover { color: var(--blue-dark); }
+    a:focus-visible { outline: 3px solid #e0a100; outline-offset: 3px; border-radius: 2px; }
+    .masthead { background: linear-gradient(135deg, #123b61, #21679b); color: white; padding: 3.25rem 1.25rem 2.75rem; }
+    .masthead-inner, .layout { width: min(1120px, 100% - 2rem); margin-inline: auto; }
+    .eyebrow { margin: 0 0 .4rem; color: #d5e9fa; font-size: .82rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
+    h1 { margin: 0; max-width: 850px; font-size: clamp(2rem, 5vw, 3.35rem); line-height: 1.12; letter-spacing: -.035em; }
+    .subtitle { max-width: 760px; margin: 1rem 0 0; color: #e8f3fc; font-size: 1.08rem; }
+    .layout { display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 1.5rem; align-items: start; padding-block: 1.5rem 3rem; }
+    nav { position: sticky; top: 1rem; padding: 1.15rem; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 3px 12px #172b3d0b; }
+    nav h2 { margin: 0 0 .65rem; font-size: 1rem; }
+    nav ul { margin: 0; padding: 0; list-style: none; }
+    nav li + li { margin-top: .35rem; }
+    nav a { display: block; padding: .35rem .45rem; border-radius: 6px; text-decoration: none; font-size: .94rem; }
+    nav a:hover { background: var(--blue-pale); }
+    main { min-width: 0; }
+    article { padding: clamp(1.2rem, 3vw, 2.3rem); background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 3px 12px #172b3d0b; }
+    h2 { margin: 2.1rem 0 .75rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); color: var(--blue-dark); font-size: clamp(1.35rem, 2.7vw, 1.8rem); line-height: 1.25; }
+    h2:first-child { margin-top: 0; }
+    h3 { margin: 1.65rem 0 .55rem; color: #263d55; font-size: 1.17rem; line-height: 1.35; }
+    p { margin: .75rem 0; }
+    ol, ul { padding-left: 1.45rem; }
+    li { padding-left: .2rem; margin-block: .42rem; }
+    li > ul, li > ol { margin-block: .45rem; }
+    blockquote { margin: 1rem 0; padding: .25rem 1rem; border-left: 4px solid #6a9bc1; background: var(--blue-pale); border-radius: 0 8px 8px 0; }
+    blockquote ol { margin-block: .5rem; }
+    .notice { margin: 1rem 0; padding: .9rem 1rem; border-left: 4px solid var(--notice-border); background: var(--notice); border-radius: 0 8px 8px 0; }
+    .definition { padding: .9rem 1rem; background: #f5f8fb; border: 1px solid var(--line); border-radius: 8px; }
+    .table-wrap { max-width: 100%; overflow-x: auto; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: .65rem .8rem; border: 1px solid var(--line); }
+    th { background: var(--blue-pale); color: #183b5d; }
+    code { padding: .08rem .3rem; background: #edf1f5; border-radius: 4px; font-size: .94em; overflow-wrap: anywhere; }
+    .references li { overflow-wrap: anywhere; }
+    footer { padding: 0 1rem 2rem; color: var(--muted); text-align: center; font-size: .9rem; }
+    @media (max-width: 760px) {
+      .layout { grid-template-columns: 1fr; }
+      nav { position: static; }
+      nav ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .15rem .5rem; }
+      nav li + li { margin-top: 0; }
+      article { padding: 1.15rem; }
+    }
+    @media print {
+      body { background: white; color: black; font-size: 10.5pt; }
+      .masthead { padding: 1rem 0; background: white; color: black; }
+      .eyebrow, .subtitle { color: #333; }
+      .layout { display: block; width: 100%; padding: 0; }
+      nav { display: none; }
+      article { padding: 0; border: 0; box-shadow: none; }
+      a { color: black; }
+      h2, h3 { break-after: avoid; }
+      table, blockquote, .notice { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <p class="eyebrow">[Organization or topic]</p>
+      <h1>[Instruction guide title]</h1>
+      <p class="subtitle">[In one or two sentences, explain who this guide is for, what they will accomplish, and what they need before starting.]</p>
+    </div>
+  </header>
+  <div class="layout">
+    <nav aria-label="On this page">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#before">Before you begin</a></li>
+        <li><a href="#steps">Step-by-step instructions</a></li>
+        <li><a href="#example">Example</a></li>
+        <li><a href="#troubleshooting">If something goes wrong</a></li>
+        <li><a href="#next-steps">Next steps and resources</a></li>
+      </ul>
+    </nav>
+    <main>
+      <article>
+        <section id="overview" aria-labelledby="overview-title">
+          <h2 id="overview-title">Overview</h2>
+          <p>[Introduce the task. Explain when to use this guide and what a successful result looks like.]</p>
+          <p class="definition"><strong>Who this is for:</strong> [Intended audience.]<br><strong>Time needed:</strong> [Estimated time.]<br><strong>Result:</strong> [What the reader will have completed.]</p>
+          <p class="notice"><strong>Important:</strong> [Add a brief deadline, eligibility rule, safety note, or other detail readers should know before proceeding.]</p>
+        </section>
+
+        <section id="before" aria-labelledby="before-title">
+          <h2 id="before-title">Before you begin</h2>
+          <p>Gather or confirm the following:</p>
+          <ul>
+            <li>[Required item, account, document, or information.]</li>
+            <li>[Permission, approval, or prerequisite.]</li>
+            <li>[Website, app, office, or resource the reader will use.]</li>
+          </ul>
+          <p>[Explain where to find anything that may be unfamiliar. Link to an official resource when available.]</p>
+        </section>
+
+        <section id="steps" aria-labelledby="steps-title">
+          <h2 id="steps-title">Step-by-step instructions</h2>
+          <ol>
+            <li><strong>[First action].</strong> [Say where to go and what to do. Name the button, menu, or form as it appears to the reader.]</li>
+            <li><strong>[Next action].</strong> [Describe the information to enter or choice to make. Include an example if it helps.]</li>
+            <li><strong>[Next action].</strong> [Explain what to review before submitting or continuing.]</li>
+            <li><strong>[Final action].</strong> [Tell the reader how to finish and what confirmation to look for.]</li>
+          </ol>
+          <blockquote>
+            <p><strong>Tip:</strong> [Add a practical suggestion that can prevent a common mistake.]</p>
+          </blockquote>
+        </section>
+
+        <section id="example" aria-labelledby="example-title">
+          <h2 id="example-title">Example</h2>
+          <p>[Show a short, realistic example of the completed form, message, result, or decision.]</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">[Item]</th><th scope="col">[Example]</th><th scope="col">[Notes]</th></tr></thead>
+              <tbody>
+                <tr><td>[Example item one]</td><td>[Sample value]</td><td>[What to check]</td></tr>
+                <tr><td>[Example item two]</td><td>[Sample value]</td><td>[What to check]</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>[Clarify which parts of the example readers should customize.]</p>
+        </section>
+
+        <section id="troubleshooting" aria-labelledby="troubleshooting-title">
+          <h2 id="troubleshooting-title">If something goes wrong</h2>
+          <ul>
+            <li><strong>[Common issue]:</strong> [A clear first step to resolve it.]</li>
+            <li><strong>[Another common issue]:</strong> [Who to contact or what information to have ready.]</li>
+            <li><strong>[Still need help?]</strong> Contact [team, office, or support channel] at [official contact details].</li>
+          </ul>
+        </section>
+
+        <section id="next-steps" aria-labelledby="next-steps-title">
+          <h2 id="next-steps-title">Next steps and resources</h2>
+          <ol>
+            <li>[Explain what to do after completing the task.]</li>
+            <li>[Describe any follow-up, review, or confirmation.]</li>
+            <li>[Name a related guide or point of contact.]</li>
+          </ol>
+          <ul class="references">
+            <li><a href="[official resource URL]">[Official resource title]</a></li>
+            <li><a href="[related guide URL]">[Related guide or form]</a></li>
+          </ul>
+          <p><small>Last updated: [Month Day, Year] · Owner: [Team or role]</small></p>
+        </section>
+      </article>
+    </main>
+  </div>
+  <footer><p>[Organization or team] · [Guide title]</p></footer>
+</body>
+</html>
