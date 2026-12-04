@@ -10,3 +10,7 @@ Canvas (Instructure) Tools to Manage Courses
 ### Excuse today’s attendance
 
 > Help me excuse a student’s attendance for today in Canvas. Follow this guide: <https://brochristensen.github.io/canvastools/excuse-attendance.html>
+
+### Update one assignment grade
+
+> Help me update one assignment grade in Canvas. Follow this guide: <https://brochristensen.github.io/canvastools/update-grade.html>
