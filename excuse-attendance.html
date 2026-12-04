@@ -102,7 +102,11 @@
       <article>
         <section id="input" aria-labelledby="input-title">
           <h2 id="input-title">What to provide</h2>
-          <p>When this page is used as instructions, ask for the two missing details below. Skip any item the user already provided.</p>
+          <p><strong>Copy and paste into ChatGPT:</strong></p>
+          <blockquote>
+            <p>Help me excuse a student’s attendance for today in Canvas. Follow this guide: <a href="https://brochristensen.github.io/canvastools/excuse-attendance.html">https://brochristensen.github.io/canvastools/excuse-attendance.html</a></p>
+          </blockquote>
+          <p>Start by asking for any missing details below. Skip anything already provided; do not summarize the guide or ask what to do with it. Ask for student information only in an institution-approved workspace. Otherwise, use the manual steps below without asking for the student’s name.</p>
           <blockquote>
             <ol>
               <li>What is the student’s full name as it appears in Canvas?</li>
@@ -116,7 +120,7 @@
         <section id="workflow" aria-labelledby="workflow-title">
           <h2 id="workflow-title">Workflow</h2>
           <ol>
-            <li><strong>Confirm Canvas access.</strong> Use the authorized Canvas session already available. Never ask the user to share a password, authentication code, or session cookie.</li>
+            <li><strong>Confirm Canvas access.</strong> Use an authorized Canvas session in a browser you can operate. If sign-in is needed and a secure browser handoff is available, let the instructor sign in directly and return control. Never ask for a password, authentication code, or session cookie in chat. If you cannot access Canvas, use the manual steps below.</li>
             <li><strong>Find the current course.</strong> Search the user’s Canvas courses for the provided course name or code. Prefer the active course for the current term. Check the course title, code, term, and section where visible.</li>
             <li><strong>Resolve the student.</strong> Search the selected course’s roster for the provided name. Confirm the match using available course context, such as section or student identifier. Do not rely on a name alone if more than one student matches.</li>
             <li><strong>Open the course attendance tool.</strong> Use the course’s attendance or Roll Call tool and select today’s date as displayed in Canvas for that course.</li>
@@ -150,7 +154,8 @@
             <li><strong>Several courses match:</strong> Ask which course or section is intended. Do not guess based only on a similar title.</li>
             <li><strong>Several students match:</strong> Ask for a distinguishing detail, such as the student’s course section or Canvas identifier. Do not change any record until there is one clear match.</li>
             <li><strong>No active course or student match:</strong> Report what could not be found and ask the user to clarify the course name, term, or spelling.</li>
-            <li><strong>Canvas is unavailable or the attendance tool cannot be accessed:</strong> Do not claim the absence was excused. Tell the user which step could not be completed and direct them to the course instructor or school’s attendance administrator.</li>
+            <li><strong>No browser access or no approved workspace:</strong> Have the instructor sign in to Canvas in their own tab. Guide them one step at a time: open the current course and correct section, open Attendance or Roll Call, select today’s date, find the student, and choose <strong>Excused</strong> only if explicitly offered. Have them reopen the same view to verify the status. The instructor makes and verifies the change; do not claim you did it or ask them to share the student’s name in chat.</li>
+            <li><strong>Attendance tool missing or permission denied:</strong> Stop and explain what could not be done. Refer the instructor to their Canvas administrator or attendance support.</li>
             <li><strong>Today’s date is unclear:</strong> Use the date displayed in the Canvas attendance tool. If the tool does not identify today clearly, ask the user which date to use before changing attendance.</li>
           </ul>
         </section>
