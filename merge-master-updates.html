@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bring selected Master updates into an existing Canvas course without replacing instructor customizations.">
+  <title>Merge Master updates into an existing Canvas course</title>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-MV9W1GLVVM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202938;
+      --muted: #526174;
+      --line: #d8e0e8;
+      --paper: #ffffff;
+      --wash: #f3f6fa;
+      --blue: #174f83;
+      --blue-dark: #103a61;
+      --blue-pale: #eaf3fb;
+      --notice: #fff8e7;
+      --notice-border: #d59b22;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--wash); color: var(--ink); line-height: 1.68; }
+    a { color: var(--blue); text-decoration-thickness: .08em; text-underline-offset: .16em; }
+    a:hover { color: var(--blue-dark); }
+    a:focus-visible { outline: 3px solid #e0a100; outline-offset: 3px; border-radius: 2px; }
+    .masthead { background: linear-gradient(135deg, #123b61, #21679b); color: white; padding: 3.25rem 1.25rem 2.75rem; }
+    .masthead-inner, .layout { width: min(1120px, 100% - 2rem); margin-inline: auto; }
+    .eyebrow { margin: 0 0 .4rem; color: #d5e9fa; font-size: .82rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
+    h1 { margin: 0; max-width: 850px; font-size: clamp(2rem, 5vw, 3.35rem); line-height: 1.12; letter-spacing: -.035em; }
+    .subtitle { max-width: 760px; margin: 1rem 0 0; color: #e8f3fc; font-size: 1.08rem; }
+    .layout { display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 1.5rem; align-items: start; padding-block: 1.5rem 3rem; }
+    nav { position: sticky; top: 1rem; padding: 1.15rem; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 3px 12px #172b3d0b; }
+    nav h2 { margin: 0 0 .65rem; font-size: 1rem; }
+    nav ul { margin: 0; padding: 0; list-style: none; }
+    nav li + li { margin-top: .35rem; }
+    nav a { display: block; padding: .35rem .45rem; border-radius: 6px; text-decoration: none; font-size: .94rem; }
+    nav a:hover { background: var(--blue-pale); }
+    main { min-width: 0; }
+    article { padding: clamp(1.2rem, 3vw, 2.3rem); background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 3px 12px #172b3d0b; }
+    h2 { margin: 2.1rem 0 .75rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); color: var(--blue-dark); font-size: clamp(1.35rem, 2.7vw, 1.8rem); line-height: 1.25; }
+    h2:first-child { margin-top: 0; }
+    h3 { margin: 1.65rem 0 .55rem; color: #263d55; font-size: 1.17rem; line-height: 1.35; }
+    p { margin: .75rem 0; }
+    ol, ul { padding-left: 1.45rem; }
+    li { padding-left: .2rem; margin-block: .42rem; }
+    li > ul, li > ol { margin-block: .45rem; }
+    blockquote { margin: 1rem 0; padding: .25rem 1rem; border-left: 4px solid #6a9bc1; background: var(--blue-pale); border-radius: 0 8px 8px 0; }
+    blockquote ol { margin-block: .5rem; }
+    .notice { margin: 1rem 0; padding: .9rem 1rem; border-left: 4px solid var(--notice-border); background: var(--notice); border-radius: 0 8px 8px 0; }
+    .definition { padding: .9rem 1rem; background: #f5f8fb; border: 1px solid var(--line); border-radius: 8px; }
+    .table-wrap { max-width: 100%; overflow-x: auto; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: .65rem .8rem; border: 1px solid var(--line); }
+    th { background: var(--blue-pale); color: #183b5d; }
+    code { padding: .08rem .3rem; background: #edf1f5; border-radius: 4px; font-size: .94em; overflow-wrap: anywhere; }
+    .references li { overflow-wrap: anywhere; }
+    footer { padding: 0 1rem 2rem; color: var(--muted); text-align: center; font-size: .9rem; }
+    @media (max-width: 760px) {
+      .layout { grid-template-columns: 1fr; }
+      nav { position: static; }
+      nav ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .15rem .5rem; }
+      nav li + li { margin-top: 0; }
+      article { padding: 1.15rem; }
+    }
+    @media print {
+      body { background: white; color: black; font-size: 10.5pt; }
+      .masthead { padding: 1rem 0; background: white; color: black; }
+      .eyebrow, .subtitle { color: #333; }
+      .layout { display: block; width: 100%; padding: 0; }
+      nav { display: none; }
+      article { padding: 0; border: 0; box-shadow: none; }
+      a { color: black; }
+      h2, h3 { break-after: avoid; }
+      table, blockquote, .notice { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <p class="eyebrow">Canvas course maintenance</p>
+      <h1>Merge Master updates into an existing Canvas course</h1>
+      <p class="subtitle">Compare both courses, bring over the approved changes, and keep the instructor’s existing work.</p>
+    </div>
+  </header>
+  <div class="layout">
+    <nav aria-label="On this page">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#overview">Start here</a></li>
+        <li><a href="#before">Confirm both courses and the scope</a></li>
+        <li><a href="#steps">Compare, merge, and verify</a></li>
+        <li><a href="#example">Example: SQL project assignments</a></li>
+        <li><a href="#troubleshooting">If you cannot safely apply a change</a></li>
+        <li><a href="#next-steps">Other CanvasTools guides</a></li>
+      </ul>
+    </nav>
+    <main>
+      <article>
+        <section id="overview" aria-labelledby="overview-title">
+          <h2 id="overview-title">Start here</h2>
+          <p><strong>Copy and paste into ChatGPT:</strong></p>
+          <blockquote><p>Help me merge selected updates from the Canvas Master into my existing course without overwriting my customizations. Follow this guide: <a href="https://brochristensen.github.io/canvastools/merge-master-updates.html">https://brochristensen.github.io/canvastools/merge-master-updates.html</a></p></blockquote>
+          <p>Use this guide when your course already exists. The Master is a read-only source. Merge selected content into matching items in your course, rather than importing the entire course, syncing over local edits, or cross-listing sections.</p>
+        </section>
+
+        <section id="before" aria-labelledby="before-title">
+          <h2 id="before-title">Confirm both courses and the scope</h2>
+          <ul>
+            <li>Ask for the <strong>Master Canvas URL</strong> and the <strong>existing course URL</strong>, unless already supplied. Verify the source, destination, course code, term, and sections. Do not assume a matching title means the courses are interchangeable.</li>
+            <li>Ask what updates to bring over and what local edits to preserve. A note from the Master author, changed item titles, a date range, or an earlier copy can help. If the professor requests a full comparison, audit first and propose a short list of changes; do not apply every difference. Never assume an item missing in the destination was accidentally omitted.</li>
+            <li>Use an authorized Canvas session. No student names, grades, or submissions are needed to compare course content. If sign-in is needed, have the professor sign in securely in the browser, not in chat.</li>
+          </ul>
+        </section>
+
+        <section id="steps" aria-labelledby="steps-title">
+          <h2 id="steps-title">Compare, merge, and verify</h2>
+          <ol>
+            <li><strong>Match the actual items.</strong> Compare the relevant modules, assignments, or pages by week, title, and purpose. Open both versions and compare the specific fields or passages. Check renamed or combined assignments so the same exercise is not added twice. If an older Master copy is available, use it to distinguish new Master wording from instructor edits. Without that baseline, label ambiguous differences instead of guessing.</li>
+            <li><strong>Show the proposed merge.</strong> For each item or group of identical changes, list the Master item, destination item, wording or section to add or replace, and what will stay as it is. Separate out conflicting edits, missing items, and related but unrequested changes. Ask before creating an item, replacing a local change, or modifying any uncertain match. Proceed only with the exact changes the professor approved.</li>
+            <li><strong>Edit in place in the destination.</strong> Amend only the approved passage in each existing item. Preserve the instructor’s assignment names, activities, custom examples, and intentional consolidations. Leave due dates, availability, section overrides, points, rubrics, submission settings, modules, and publication unchanged unless the professor explicitly approves those changes too. Do not edit the Master or touch grades or submissions.</li>
+            <li><strong>Check links before saving.</strong> Point to the matching destination assignment, page, or file when a Master link would send students back to the Master. Keep working local links and check embedded files, images, and external tool links. Flag access that you cannot verify; do not assume students have the same access as instructors.</li>
+            <li><strong>Reopen and verify.</strong> After saving, reload every changed destination item and confirm the new passage, local wording, formatting, links, and unchanged settings. Report what changed, what was deliberately left alone, and any unresolved items. If you could not verify student access, say so.</li>
+          </ol>
+        </section>
+
+        <section id="example" aria-labelledby="example-title">
+          <h2 id="example-title">Example: SQL project assignments</h2>
+          <p>The Master adds wording describing <strong>Creating Your Own Database</strong> and weekly <strong>Project Implementation</strong> work as rough drafts for a polished final project. The instructor requests just that wording.</p>
+          <div class="table-wrap"><table><thead><tr><th scope="col">Destination item</th><th scope="col">Bring over</th><th scope="col">Keep as is</th></tr></thead><tbody><tr><td>Creating Your Own Database</td><td>The sentences connecting the initial design and later revision to the final project.</td><td>The instructor’s existing overview, instructions, and settings.</td></tr><tr><td>Matching weekly Project Implementation assignments</td><td>The new final-project connection and grading-focus section.</td><td>Weekly scenarios, tasks, dates, and points. Do not add a duplicate assignment.</td></tr><tr><td>Final project assignment</td><td>None unless separately approved. Mention any other Master changes you noticed.</td><td>The existing final project and its settings.</td></tr></tbody></table></div>
+        </section>
+
+        <section id="troubleshooting" aria-labelledby="troubleshooting-title">
+          <h2 id="troubleshooting-title">If you cannot safely apply a change</h2>
+          <ul><li><strong>No clear match or conflicting changes:</strong> Show the relevant passages and ask which version to keep or how to combine them.</li><li><strong>Blueprint-managed or locked content:</strong> Don’t unlock, unlink, or force a sync. Check with the instructor or Canvas administrator about the approved way to update the item.</li><li><strong>No Canvas access:</strong> Have the professor open both items, compare only their descriptions or settings as needed, and offer exact text and where to paste it. The professor saves and verifies in Canvas. State what you could not verify yourself.</li></ul>
+        </section>
+
+        <section id="next-steps" aria-labelledby="next-steps-title">
+          <h2 id="next-steps-title">Other CanvasTools guides</h2>
+          <ul class="references"><li><a href="canvascourse-rollover.html">Copy a course for next semester</a></li><li><a href="adjust-due-dates.html">Audit and adjust dates in an existing course</a></li></ul>
+        </section>
+      </article>
+    </main>
+  </div>
+  <footer><p>Canvas Tools · Merge Master updates</p></footer>
+</body>
+</html>
