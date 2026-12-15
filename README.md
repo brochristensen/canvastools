@@ -22,3 +22,7 @@ Canvas (Instructure) Tools to Manage Courses
 ### Update one assignment grade
 
 > Help me update one assignment grade in Canvas. Follow this guide: <https://brochristensen.github.io/canvastools/update-grade.html>
+
+### Adjust due dates in an existing course
+
+> Help me audit and adjust due dates in an existing Canvas course without copying it. Follow this guide: <https://brochristensen.github.io/canvastools/adjust-due-dates.html>
