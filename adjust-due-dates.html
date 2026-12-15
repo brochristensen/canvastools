@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Audit and adjust dates in an existing Canvas course without copying it.">
+  <title>Adjust due dates in an existing Canvas course</title>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-MV9W1GLVVM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202938;
+      --muted: #526174;
+      --line: #d8e0e8;
+      --paper: #ffffff;
+      --wash: #f3f6fa;
+      --blue: #174f83;
+      --blue-dark: #103a61;
+      --blue-pale: #eaf3fb;
+      --notice: #fff8e7;
+      --notice-border: #d59b22;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--wash); color: var(--ink); line-height: 1.68; }
+    a { color: var(--blue); text-decoration-thickness: .08em; text-underline-offset: .16em; }
+    a:hover { color: var(--blue-dark); }
+    a:focus-visible { outline: 3px solid #e0a100; outline-offset: 3px; border-radius: 2px; }
+    .masthead { background: linear-gradient(135deg, #123b61, #21679b); color: white; padding: 3.25rem 1.25rem 2.75rem; }
+    .masthead-inner, .layout { width: min(1120px, 100% - 2rem); margin-inline: auto; }
+    .eyebrow { margin: 0 0 .4rem; color: #d5e9fa; font-size: .82rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
+    h1 { margin: 0; max-width: 850px; font-size: clamp(2rem, 5vw, 3.35rem); line-height: 1.12; letter-spacing: -.035em; }
+    .subtitle { max-width: 760px; margin: 1rem 0 0; color: #e8f3fc; font-size: 1.08rem; }
+    .layout { display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 1.5rem; align-items: start; padding-block: 1.5rem 3rem; }
+    nav { position: sticky; top: 1rem; padding: 1.15rem; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 3px 12px #172b3d0b; }
+    nav h2 { margin: 0 0 .65rem; font-size: 1rem; }
+    nav ul { margin: 0; padding: 0; list-style: none; }
+    nav li + li { margin-top: .35rem; }
+    nav a { display: block; padding: .35rem .45rem; border-radius: 6px; text-decoration: none; font-size: .94rem; }
+    nav a:hover { background: var(--blue-pale); }
+    main { min-width: 0; }
+    article { padding: clamp(1.2rem, 3vw, 2.3rem); background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 3px 12px #172b3d0b; }
+    h2 { margin: 2.1rem 0 .75rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); color: var(--blue-dark); font-size: clamp(1.35rem, 2.7vw, 1.8rem); line-height: 1.25; }
+    h2:first-child { margin-top: 0; }
+    h3 { margin: 1.65rem 0 .55rem; color: #263d55; font-size: 1.17rem; line-height: 1.35; }
+    p { margin: .75rem 0; }
+    ol, ul { padding-left: 1.45rem; }
+    li { padding-left: .2rem; margin-block: .42rem; }
+    li > ul, li > ol { margin-block: .45rem; }
+    blockquote { margin: 1rem 0; padding: .25rem 1rem; border-left: 4px solid #6a9bc1; background: var(--blue-pale); border-radius: 0 8px 8px 0; }
+    blockquote ol { margin-block: .5rem; }
+    .notice { margin: 1rem 0; padding: .9rem 1rem; border-left: 4px solid var(--notice-border); background: var(--notice); border-radius: 0 8px 8px 0; }
+    .definition { padding: .9rem 1rem; background: #f5f8fb; border: 1px solid var(--line); border-radius: 8px; }
+    .table-wrap { max-width: 100%; overflow-x: auto; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: .65rem .8rem; border: 1px solid var(--line); }
+    th { background: var(--blue-pale); color: #183b5d; }
+    code { padding: .08rem .3rem; background: #edf1f5; border-radius: 4px; font-size: .94em; overflow-wrap: anywhere; }
+    .references li { overflow-wrap: anywhere; }
+    footer { padding: 0 1rem 2rem; color: var(--muted); text-align: center; font-size: .9rem; }
+    @media (max-width: 760px) {
+      .layout { grid-template-columns: 1fr; }
+      nav { position: static; }
+      nav ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .15rem .5rem; }
+      nav li + li { margin-top: 0; }
+      article { padding: 1.15rem; }
+    }
+    @media print {
+      body { background: white; color: black; font-size: 10.5pt; }
+      .masthead { padding: 1rem 0; background: white; color: black; }
+      .eyebrow, .subtitle { color: #333; }
+      .layout { display: block; width: 100%; padding: 0; }
+      nav { display: none; }
+      article { padding: 0; border: 0; box-shadow: none; }
+      a { color: black; }
+      h2, h3 { break-after: avoid; }
+      table, blockquote, .notice { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <p class="eyebrow">Canvas scheduling guide</p>
+      <h1>Adjust due dates in an existing Canvas course</h1>
+      <p class="subtitle">Check the academic calendar, account for changes in class meeting days, and verify approved edits without copying the course.</p>
+    </div>
+  </header>
+  <div class="layout">
+    <nav aria-label="On this page">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#overview">Start here</a></li>
+        <li><a href="#before">Confirm the course and calendar</a></li>
+        <li><a href="#steps">Audit, propose, and apply</a></li>
+        <li><a href="#example">Example: Monday/Wednesday to Tuesday/Thursday</a></li>
+        <li><a href="#troubleshooting">If Canvas access is unavailable</a></li>
+        <li><a href="#next-steps">Resources</a></li>
+      </ul>
+    </nav>
+    <main>
+      <article>
+        <section id="overview" aria-labelledby="overview-title">
+          <h2 id="overview-title">Start here</h2>
+          <p><strong>Copy and paste into ChatGPT:</strong></p>
+          <blockquote><p>Help me audit and adjust due dates in an existing Canvas course without copying it. Follow this guide: <a href="https://brochristensen.github.io/canvastools/adjust-due-dates.html">https://brochristensen.github.io/canvastools/adjust-due-dates.html</a></p></blockquote>
+          <p>Use this on a course that already exists in Canvas. Do not import content, merge sections, move assignments between modules, or change course publication. Keep an unpublished course unpublished.</p>
+        </section>
+
+        <section id="before" aria-labelledby="before-title">
+          <h2 id="before-title">Confirm the course and calendar</h2>
+          <p>Ask only for information not already provided: the Canvas course URL, term or block if unclear, and what the professor wants adjusted. Ask whether meeting days changed. If the old or new pattern is unclear, ask for the old and new days and times for each affected section. Do not infer meeting days from due dates.</p>
+          <p>Match the Canvas course, sections, and time zone to the institution’s official academic calendar for that exact term and block. Check the start and end of classes, holidays, substitute class days, and finals. For <code>byui.instructure.com</code>, use the <a href="https://www.byui.edu/academic-calendar/upcoming-dates-deadlines">BYU–Idaho calendar</a>, not BYU in Provo. Verify the finals slot separately if the official calendar lists only a finals window.</p>
+        </section>
+
+        <section id="steps" aria-labelledby="steps-title">
+          <h2 id="steps-title">Audit, propose, and apply</h2>
+          <ol>
+            <li><strong>Audit before editing.</strong> In <strong>Modules</strong> and the <strong>Syllabus</strong> course summary, make a table with one row per numbered module: intended teaching week (with date range), actual due dates and dated to-dos, affected sections, and conflicts. Include assignments, quizzes, attendance, and dated prep; distinguish unpublished items and section overrides. Flag consecutive modules sharing a week, unexpected gaps, items due outside their module’s intended week, attendance on no-class days, deadlines on holidays, and dates outside the term or approved finals window.</li>
+            <li><strong>Adjust class-linked items, not everything.</strong> Moving from Monday/Wednesday to Tuesday/Thursday generally means moving Day 1 to Tuesday and Day 2 to Thursday of the same teaching week. Apply that to attendance, in-class work, and prep tied to a meeting. Keep independent deadlines and local due times unless there is a separate conflict or instruction. If timing is relative to class, preserve that relationship. Check <strong>Available from</strong> and <strong>Until</strong> so they still make sense; only change them when included in the approved plan.</li>
+            <li><strong>Handle holidays and mixed schedules.</strong> Follow the actual substitute-day rules for each section. Do not move attendance to a day when that section does not meet. Show whether to use section-specific dates or unpublish an attendance item for a canceled meeting. Do not unpublish a shared item if another section still needs it. For other work due on an official holiday, propose a new deadline rather than unpublishing it. Keep intentional overlaps, gaps, and independent deadlines unless the professor approves a change.</li>
+            <li><strong>Show the exact plan and get approval.</strong> For each proposed change, show the item, section, current date and time, proposed date and time, and reason. List any attendance publication changes separately. If restoring a missing teaching week would shift later weeks, show all downstream effects. If the course is live or work has been submitted, flag any impact on availability, late marks, or students who have already submitted before proceeding.</li>
+            <li><strong>Apply and verify.</strong> Edit only approved dates or attendance publication changes. Use <strong>Assignments → options menu → Edit Assignment Dates</strong> where available; open individual items and use their <strong>Assign To</strong> settings for section-specific dates. Save, then reload and recheck the affected item settings, module pages, and syllabus. Report the changes and unresolved conflicts; preserve course publication status.</li>
+          </ol>
+        </section>
+
+        <section id="example" aria-labelledby="example-title">
+          <h2 id="example-title">Example: Monday/Wednesday to Tuesday/Thursday</h2>
+          <p>In a regular teaching week with no holidays, a proposed audit might look like this:</p>
+          <div class="table-wrap"><table><thead><tr><th scope="col">Module and intended week</th><th scope="col">Actual due dates</th><th scope="col">Proposed dates</th></tr></thead><tbody><tr><td>Week 5, Monday–Sunday</td><td>Day 1 attendance: Mon 11:59 p.m.<br>Day 2 in-class work: Wed 11:59 p.m.<br>Online practice: Sat 11:59 p.m.</td><td>Attendance: Tue 11:59 p.m.<br>In-class work: Thu 11:59 p.m.<br>Online practice: unchanged</td></tr><tr><td>Week 6, following Monday–Sunday</td><td>Two deadlines still show Week 5 dates.</td><td>Flag the overlap and show the exact proposed Week 6 dates for approval.</td></tr></tbody></table></div>
+        </section>
+
+        <section id="troubleshooting" aria-labelledby="troubleshooting-title">
+          <h2 id="troubleshooting-title">If Canvas access is unavailable</h2>
+          <p>Have the professor open Canvas in their own tab. Walk them through the same audit and edits, one step at a time, using dates and item titles rather than student records. Never ask for credentials. Report what the professor confirms separately from anything you verified directly.</p>
+        </section>
+
+        <section id="next-steps" aria-labelledby="next-steps-title">
+          <h2 id="next-steps-title">Resources</h2>
+          <ul class="references"><li><a href="https://www.byui.edu/academic-calendar/upcoming-dates-deadlines">BYU–Idaho academic calendar</a></li><li><a href="canvascourse-rollover.html">Copy a course for next semester (separate guide)</a></li></ul>
+        </section>
+      </article>
+    </main>
+  </div>
+  <footer><p>Canvas Tools · Adjust due dates</p></footer>
+</body>
+</html>
