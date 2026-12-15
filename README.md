@@ -18,3 +18,7 @@ Canvas (Instructure) Tools to Manage Courses
 ### Submit final grades
 
 > Help me submit final grades for my BYU–Idaho Canvas sections. Follow this guide: <https://brochristensen.github.io/canvastools/submit-final-grades.html>
+
+### Check grade rounding thresholds
+
+> Which students would move up a letter grade if I rounded final percentages to the nearest whole percent, with .5 rounding up? Follow this guide: <https://brochristensen.github.io/canvastools/grade-rounding.html>
