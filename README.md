@@ -7,6 +7,14 @@ Canvas (Instructure) Tools to Manage Courses
 
 > Automatically help me copy my course or the master for next semester using my browser or yours by having me login and use these instructions: <https://brochristensen.github.io/canvastools/canvascourse-rollover.html>
 
+### Check final grade rounding thresholds
+
+> Which students would move up a letter grade if I rounded final percentages to the nearest whole percent, with .5 rounding up? Follow this guide: <https://brochristensen.github.io/canvastools/grade-rounding.html>
+
+### Submit final grades
+
+> Help me submit final grades for my BYU–Idaho Canvas sections. Follow this guide: <https://brochristensen.github.io/canvastools/submit-final-grades.html>
+
 ### Excuse today’s attendance
 
 > Help me excuse a student’s attendance for today in Canvas. Follow this guide: <https://brochristensen.github.io/canvastools/excuse-attendance.html>
@@ -14,11 +22,3 @@ Canvas (Instructure) Tools to Manage Courses
 ### Update one assignment grade
 
 > Help me update one assignment grade in Canvas. Follow this guide: <https://brochristensen.github.io/canvastools/update-grade.html>
-
-### Submit final grades
-
-> Help me submit final grades for my BYU–Idaho Canvas sections. Follow this guide: <https://brochristensen.github.io/canvastools/submit-final-grades.html>
-
-### Check grade rounding thresholds
-
-> Which students would move up a letter grade if I rounded final percentages to the nearest whole percent, with .5 rounding up? Follow this guide: <https://brochristensen.github.io/canvastools/grade-rounding.html>
