@@ -14,3 +14,7 @@ Canvas (Instructure) Tools to Manage Courses
 ### Update one assignment grade
 
 > Help me update one assignment grade in Canvas. Follow this guide: <https://brochristensen.github.io/canvastools/update-grade.html>
+
+### Submit final grades
+
+> Help me submit final grades for my BYU–Idaho Canvas sections. Follow this guide: <https://brochristensen.github.io/canvastools/submit-final-grades.html>
