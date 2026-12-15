@@ -26,3 +26,7 @@ Canvas (Instructure) Tools to Manage Courses
 ### Adjust due dates in an existing course
 
 > Help me audit and adjust due dates in an existing Canvas course without copying it. Follow this guide: <https://brochristensen.github.io/canvastools/adjust-due-dates.html>
+
+### Merge Master updates into an existing course
+
+> Help me merge selected updates from the Canvas Master into my existing course without overwriting my customizations. Follow this guide: <https://brochristensen.github.io/canvastools/merge-master-updates.html>
